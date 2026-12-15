@@ -1,0 +1,103 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#080B14" />
+      <stop offset="50%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#090D1A" />
+    </linearGradient>
+
+    <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(260 150) rotate(25) scale(420 220)">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glowBlue" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(960 170) rotate(-15) scale(400 220)">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glowPurple" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(620 40) scale(340 160)">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="neonLine" x1="120" y1="0" x2="1080" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0" />
+      <stop offset="25%" stop-color="#00E5FF" stop-opacity="0.9" />
+      <stop offset="60%" stop-color="#3B82F6" stop-opacity="0.9" />
+      <stop offset="85%" stop-color="#8B5CF6" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="textGrad" x1="220" y1="120" x2="980" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="55%" stop-color="#E0F7FF" />
+      <stop offset="100%" stop-color="#93C5FD" />
+    </linearGradient>
+
+    <pattern id="cyberGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.8" stroke-opacity="0.55" />
+    </pattern>
+
+    <filter id="neonGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Base Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="320" rx="16" fill="url(#cyberGrid)" />
+
+  <!-- Ambient Glows -->
+  <rect width="1200" height="320" rx="16" fill="url(#glowCyan)" />
+  <rect width="1200" height="320" rx="16" fill="url(#glowBlue)" />
+  <rect width="1200" height="320" rx="16" fill="url(#glowPurple)" />
+
+  <!-- Circuit Traces Left -->
+  <g stroke="#00E5FF" stroke-opacity="0.35" stroke-width="1.5" fill="none">
+    <path d="M 40 70 H 150 L 180 100 H 230" />
+    <circle cx="40" cy="70" r="3" fill="#00E5FF" />
+    <circle cx="230" cy="100" r="3" fill="#00E5FF" />
+    <path d="M 40 250 H 120 L 160 210 H 210" />
+    <circle cx="40" cy="250" r="3" fill="#3B82F6" />
+  </g>
+
+  <!-- Circuit Traces Right -->
+  <g stroke="#3B82F6" stroke-opacity="0.35" stroke-width="1.5" fill="none">
+    <path d="M 1160 75 H 1040 L 1010 105 H 960" />
+    <circle cx="1160" cy="75" r="3" fill="#8B5CF6" />
+    <circle cx="960" cy="105" r="3" fill="#3B82F6" />
+    <path d="M 1160 245 H 1060 L 1020 205 H 970" />
+    <circle cx="1160" cy="245" r="3" fill="#00E5FF" />
+  </g>
+
+  <!-- Glassmorphism Center Frame -->
+  <rect x="130" y="56" width="940" height="208" rx="14" fill="#0D1117" fill-opacity="0.65" stroke="#1E293B" stroke-width="1.2" />
+
+  <!-- Corner Brackets -->
+  <path d="M 130 84 V 66 C 130 60.477 134.477 56 140 56 H 158" stroke="#00E5FF" stroke-width="2" filter="url(#neonGlow)" />
+  <path d="M 1070 84 V 66 C 1070 60.477 1065.523 56 1060 56 H 1042" stroke="#3B82F6" stroke-width="2" filter="url(#neonGlow)" />
+  <path d="M 130 236 V 254 C 130 259.523 134.477 264 140 264 H 158" stroke="#3B82F6" stroke-width="2" filter="url(#neonGlow)" />
+  <path d="M 1070 236 V 254 C 1070 259.523 1065.523 264 1060 264 H 1042" stroke="#8B5CF6" stroke-width="2" filter="url(#neonGlow)" />
+
+  <!-- Status Pill -->
+  <rect x="495" y="76" width="210" height="26" rx="13" fill="#00E5FF" fill-opacity="0.10" stroke="#00E5FF" stroke-opacity="0.4" stroke-width="1" />
+  <circle cx="515" cy="89" r="3.5" fill="#00E5FF" filter="url(#neonGlow)" />
+  <text x="606" y="93" text-anchor="middle" fill="#00E5FF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.5">SYSTEM // ONLINE</text>
+
+  <!-- Main Title -->
+  <text x="600" y="156" text-anchor="middle" fill="url(#textGrad)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="4">SIRAPAT VIVEGHUTSAGUN</text>
+
+  <!-- Neon Divider -->
+  <rect x="260" y="176" width="680" height="2" fill="url(#neonLine)" filter="url(#neonGlow)" />
+
+  <!-- Subtitle -->
+  <text x="600" y="212" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" letter-spacing="3.5">COMPUTER SCIENCE STUDENT | DEVELOPER</text>
+
+  <!-- Location Tag -->
+  <text x="600" y="242" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="1.5" opacity="0.85">PHAYAO, THAILAND  •  UNIVERSITY OF PHAYAO</text>
+</svg>
