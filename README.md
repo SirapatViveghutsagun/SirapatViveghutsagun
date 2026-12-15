@@ -69,9 +69,9 @@ Computer Science student at **University of Phayao** with a strong interest in *
     <td width="50%" valign="top">
       <h3>Database & Backend</h3>
       <p>
-        <img src="https://skillicons.dev/icons?i=supabase,mysql&theme=dark" alt="Database and Backend" />
+        <img src="https://skillicons.dev/icons?i=supabase,mysql,postgres,mongodb,sqlite&theme=dark" alt="Database and Backend" />
       </p>
-      <sub>Supabase • MySQL</sub>
+      <sub>Supabase • MySQL • PostgreSQL • MongoDB • SQLite</sub>
     </td>
     <td width="50%" valign="top">
       <h3>Development Tools</h3>
