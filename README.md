@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:075985,100:06B6D4&height=200&section=header&text=Sirapat%20Viveghutsagun&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=Computer%20Science%20Student%20%7C%20Developer&descAlignY=58&descSize=16" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:075985,100:06B6D4&height=220&section=header&text=Sirapat%20Viveghutsagun&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=Computer%20Science%20Student%20%7C%20Developer&descAlignY=58&descSize=16&animation=fadeIn" width="100%" />
 
 <h3>👋 Hello World! I'm Sirapat</h3>
 
@@ -150,9 +150,11 @@ A platform that helps university students find teammates for software developmen
 ## 🐍 Contribution Graph
 
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/SirapatViveghutsagun/SirapatViveghutsagun/output/github-contribution-grid-snake-dark.svg" width="100%" />
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SirapatViveghutsagun/SirapatViveghutsagun/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SirapatViveghutsagun/SirapatViveghutsagun/output/github-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/SirapatViveghutsagun/SirapatViveghutsagun/output/github-snake.svg" width="100%" />
+  </picture>
 </div>
 
 ---
@@ -179,6 +181,6 @@ A platform that helps university students find teammates for software developmen
 
 *"Great things are built one line of code at a time."*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:075985,100:0F172A&height=100&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:075985,100:0F172A&height=120&section=footer" width="100%" />
 
 </div>
