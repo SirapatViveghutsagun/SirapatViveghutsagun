@@ -1,29 +1,184 @@
-![](https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExeXY4MnQwaXoydGoycXpqdHdyODRscmc3Zzl2bjU4d2hnbDBpbHRoZSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/YcXkgqd7wfSrbc82Ya/giphy.gif)
 
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Sirapat Viveghutsagun 
+<!-- ================= PROFILE HEADER ================= -->
 
-💪STUDENT IN THE UNIVERSITY OF PHAYAO 🌏
+<div align="center">
 
-🤯 I'm learning to be developer 😔
-* 🌍  I'm based in Phayao, Thailand 🇹🇭
-* 🥰  You can contact me at [Sirapatviveghutsagun@gmail.com](mailto:Sirapatviveghutsagun@gmail.com)👨‍💻
-* * ✉️   I'm currently learning Python Language.  👨‍💻
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:075985,100:06B6D4&height=200&section=header&text=Sirapat%20Viveghutsagun&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=Computer%20Science%20Student%20%7C%20Developer&descAlignY=58&descSize=16" width="100%" />
 
-### Skills
+<h3>👋 Hello World! I'm Sirapat</h3>
 
-<p align="left"> <a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" alt="Python" title="Python" width="36" height="36" /></a><a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" alt="Git" title="Git" width="36" height="36" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" title="VS Code" width="36" height="36" /></a><a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" alt="Bootstrap" title="Bootstrap" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" alt="HTML5" title="HTML5" width="36" height="36" /></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" alt="React" title="React" width="36" height="36" /></a><a href="https://nextjs.org/docs" target="_blank" rel="noreferrer"><a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" alt="Figma" title="Figma" width="36" height="36" /></a><a href="https://metamask.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/metamask-colored.svg" alt="MetaMask" title="MetaMask" width="36" height="36" /></a><a href="https://ethereum.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/ethereum-colored.svg" alt="Ethereum" title="Ethereum" width="36" height="36" /></a><a href="https://cloud.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/googlecloud-colored.svg" alt="Google Cloud" title="Google Cloud" width="36" height="36" /></a><a href="https://apple.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/macos-colored-dark.svg" alt="MacOS" title="MacOS" width="36" height="36" /></a> </p> 
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Computer+Science+Student;Frontend+Developer+in+Progress;Building+Web+Applications;Always+Learning+Something+New" />
+</p>
 
-### Socials  
+<p>
+  <a href="https://github.com/SirapatViveghutsagun">
+    <img src="https://img.shields.io/github/followers/SirapatViveghutsagun?style=for-the-badge&logo=github&label=Followers&color=0EA5E9" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=SirapatViveghutsagun&style=for-the-badge&color=0EA5E9&label=PROFILE+VIEWS" />
+</p>
 
-<p align="left"> <a href="https://www.github.com/SirapatViveghutsagun" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a> <a href="https://www.facebook.com/Sirapat Viveghutsagun" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" width="32" height="32" alt="Facebook" title="Facebook" /> </picture> </a></p>
-<a href="https://www.github.com/SirapatViveghutsagun" target="_blank" rel="noreferrer"><img src="https://img.shields.io/github/followers/SirapatViveghutsagun?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917" /></a>
+</div>
 
-### Badges
+---
 
-<b>My GitHub Stats</b>
+<!-- ================= ABOUT ME ================= -->
 
-<a href="http://www.github.com/SirapatViveghutsagun"><img src="https://github-readme-stats.vercel.app/api?username=SirapatViveghutsagun&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="SirapatViveghutsagun's GitHub stats" /></a>
+## 💫 About Me
 
-<a href="http://www.github.com/SirapatViveghutsagun"><img src="https://github-readme-streak-stats.herokuapp.com/?user=SirapatViveghutsagun&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
+```yaml
+name: Sirapat Viveghutsagun
+nickname: Title
+location: Phayao, Thailand 🇹🇭
+university: University of Phayao
+major: Computer Science
+role: Student Developer
 
-<a href="https://github.com/SirapatViveghutsagun" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SirapatViveghutsagun&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+currently_learning:
+  - Python
+  - Software Development
+  - Modern Web Technologies
+
+interests:
+  - Frontend Development
+  - UI/UX Design
+  - Web Applications
+  - Problem Solving
+
+motto: "Keep Learning, Keep Building."
+```
+
+- 🎓 Computer Science student at University of Phayao.
+- 💻 Interested in building modern and user-friendly web applications.
+- 🚀 Enjoy learning new technologies and solving problems.
+- 🎨 Passionate about UI/UX and creative development.
+- 🌱 Currently improving my programming and software development skills.
+
+📫 **Contact:** [Sirapatviveghutsagun@gmail.com](mailto:Sirapatviveghutsagun@gmail.com)
+
+---
+
+<!-- ================= TECH STACK ================= -->
+
+## 🛠️ Tech Stack & Tools
+
+### Programming Languages
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,html,css,js,sql" />
+</p>
+
+### Frameworks & Libraries
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap" />
+</p>
+
+### Database & Backend
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=supabase,mysql" />
+</p>
+
+### Development Tools
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,figma,vercel" />
+</p>
+
+---
+
+<!-- ================= PROJECTS ================= -->
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%">
+
+### 🏥 Easy Nurse
+
+**Nurse Shift Scheduling System**
+
+A web application designed to improve nurse shift scheduling and workforce management.
+
+**Tech Stack**
+- Next.js
+- React
+- Supabase
+- MySQL / SQL
+
+**Focus:** Constraint Algorithm, Genetic Algorithm & Fitness Function.
+
+</td>
+<td width="50%">
+
+### 💡 DevMate
+
+**Developer Team Matching Platform**
+
+A platform that helps university students find teammates for software development projects based on their skills and interests.
+
+**Tech Stack**
+- Next.js
+- Supabase
+- Tailwind CSS
+- Vercel
+
+**Focus:** Team Matching, UI/UX & Web Development.
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- ================= GITHUB STATS ================= -->
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SirapatViveghutsagun&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&include_all_commits=true" />
+
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=SirapatViveghutsagun&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" />
+
+<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SirapatViveghutsagun&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&langs_count=8" />
+
+</div>
+
+---
+
+<!-- ================= CONTRIBUTION GRAPH ================= -->
+
+## 🐍 Contribution Graph
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/SirapatViveghutsagun/SirapatViveghutsagun/output/github-contribution-grid-snake-dark.svg" width="100%" />
+
+</div>
+
+---
+
+<!-- ================= CONNECT ================= -->
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/SirapatViveghutsagun">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="mailto:Sirapatviveghutsagun@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+</div>
+
+<div align="center">
+
+### 💙 Thanks for visiting my profile!
+
+*"Great things are built one line of code at a time."*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:075985,100:0F172A&height=100&section=footer" width="100%" />
+
+</div>
