@@ -53,9 +53,9 @@ Computer Science student at **University of Phayao** with a strong interest in *
     <td width="50%" valign="top">
       <h3>Programming</h3>
       <p>
-        <img src="https://skillicons.dev/icons?i=python,js,html,css,mysql&theme=dark" alt="Programming Languages" />
+        <img src="https://skillicons.dev/icons?i=python,js,html,css,mysql,go&theme=dark" alt="Programming Languages" />
       </p>
-      <sub>Python • JavaScript • HTML5 • CSS3 • SQL</sub>
+      <sub>Python • JavaScript • HTML5 • CSS3 • SQL • Go</sub>
     </td>
     <td width="50%" valign="top">
       <h3>Frameworks & Libraries</h3>
